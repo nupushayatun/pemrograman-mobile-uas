@@ -1,0 +1,35 @@
+name: fit_reminder
+description: A fitness reminder app for UAS
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP untuk API
+  http: ^1.2.1
+
+  # State management
+  provider: ^6.1.2
+
+  # Notifikasi (punyamu sudah pakai)
+  flutter_local_notifications: ^17.2.4
+
+  # Timezone
+  timezone: ^0.9.4
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true
